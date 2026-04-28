@@ -1,0 +1,9 @@
+,name,Age,roll_no,major,grade,email,city
+0,Azhan,20,13,Computer Science,A,azhan@example.com,Lahore
+1,Hamza,21,14,Mathematics,B,hamza@example.com,Karachi
+2,Sualeh,18,22,Physics,A,sualeh@example.com,Islamabad
+3,Hasnnain,20,47,Chemistry,B,hasnnain@example.com,Peshawar
+4,Sara,22,33,Biology,A,sara@example.com,Quetta
+5,Ali,19,27,Engineering,C,ali@example.com,Faisalabad
+6,Fatima,21,30,Arts,B,fatima@example.com,Multan
+7,Omar,23,45,Economics,A,omar@example.com,Rawalpindi
